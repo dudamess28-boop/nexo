@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nexo</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head><body>
+<div id="splash" aria-label="Nexo"><svg viewBox="0 -14 60 108" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF4D8D"/><stop offset=".55" stop-color="#FF8A4C"/><stop offset="1" stop-color="#FFC857"/></linearGradient></defs>
+<path class="n" pathLength="1" d="M8 86V8L52 86V8" fill="none" stroke="url(#sg)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="a1" d="M8-6H40M32-12l8 6-8 6" fill="none" stroke="#FFC857" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="a2" d="M52 100H20M28 94l-8 6 8 6" fill="none" stroke="#FF4D8D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="w">exo</span></div>
+<div class="app" id="app"></div>
+<nav class="nav" id="nav" aria-label="Principal" hidden></nav>
+<!-- Scripts comuns (não módulos): os onclick inline dependem de funções globais. A ordem importa. -->
+<script src="js/utils.js"></script>
+<script src="js/store.js"></script>
+<script src="js/views/login.js"></script>
+<script src="js/views/onboarding.js"></script>
+<script src="js/views/home.js"></script>
+<script src="js/views/expenses.js"></script>
+<script src="js/views/goals.js"></script>
+<script src="js/views/group.js"></script>
+<script src="js/views/profile.js"></script>
+<script src="js/app.js"></script>
+<script src="js/splash.js"></script>
+</body></html>
